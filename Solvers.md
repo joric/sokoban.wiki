@@ -1,19 +1,4 @@
-The main breakththrough is using ID (Iterative Deepening) A-star instead of a simple A-star.
-
-* https://sokoban.dk/wp-content/uploads/2016/02/Timo-Virkkala-Solving-Sokoban-Masters-Thesis.pdf
-
-### Festival
-
-Festival is a Sokoban solver written by Yaron Shoham. It is based on the novel FESS search algorithm (presented in CoG 2020).
-Festival is the first program that solves all 90 levels of the XSokoban benchmark. It's slower than YASS.
-
-* https://festival-solver.site
-
-Also this page has a bunch of solvers, including Prolog Solver Generator (that's really slow):
-
-* https://www.joriswit.nl/sokoban/en/solvers.htm
-
-### YASS
+## YASS
 
 See [YASS solver](./tools/YASS/) directory for details (it is used in this game as a WASM binary).
 
@@ -77,7 +62,7 @@ rtl.run();
 </script>
 ```
 
-## Build
+### Build
 
 There are no WASM binary releases, you need LLVM 12.0.1 and FPC 3.2.2 to build cross-compiler from source.
 
@@ -113,9 +98,26 @@ I've used [fpc_wasm example](https://github.com/mikewarot/fpc_wasm) and replaced
 
 You also need to implement args_get and args_sizes_get to pass arguments to a program (see WASM_loader.js).
 
-## References
+### References
 
 * https://wiki.freepascal.org/WebAssembly
 * https://github.com/mikewarot/fpc_wasm used as the main source
 * https://www.freepascal.org/~michael/pas2js-demos/wasienv/terminal/ terminal demo
 * https://github.com/fpc/pas2js/tree/main/demo/wasienv other examples
+
+## Other solvers
+
+The main breakththrough is using ID (Iterative Deepening) A-star instead of a simple A-star.
+
+* https://sokoban.dk/wp-content/uploads/2016/02/Timo-Virkkala-Solving-Sokoban-Masters-Thesis.pdf
+
+### Festival
+
+Festival is a Sokoban solver written by Yaron Shoham. It is based on the novel FESS search algorithm (presented in CoG 2020).
+Festival is the first program that solves all 90 levels of the XSokoban benchmark. It's slower than YASS.
+
+* https://festival-solver.site
+
+Also this page has a bunch of solvers, including Prolog Solver Generator (that's really slow):
+
+* https://www.joriswit.nl/sokoban/en/solvers.htm
