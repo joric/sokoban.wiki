@@ -77,9 +77,9 @@ MegaZeux has gdm2s3m converter:
 * https://www.digitalmzx.com/wiki/GDM
 * https://github.com/AliceLR/megazeux/tree/master/contrib/gdm2s3m
 
-After converting FORTNOKS.GDM to .s3m you can open it in OpenMPT and save samples as .wav (enum value is sample id minus 1 in hex).
+After converting FORTNOKS.GDM to .s3m you can open it in OpenMPT and save samples as .wav:
 
-id | file | name | hex
+id | file | name | ofs
 ---|---|---|---
 17 | Yeah.wav | end_level | 0x10
 18 | Brlrlrlm.wav | place_gem | 0x11
