@@ -93,5 +93,5 @@ id | file | name | ofs
 
 All 20 16x10 maps in these games are original (probably mostly because of the screen size limitation at the time).
 
-* There are original "pusher" maps on GitHub: https://github.com/begoon/sokoban-maps
+* You can compare them to the original "pusher" maps on GitHub: https://github.com/begoon/sokoban-maps
 
