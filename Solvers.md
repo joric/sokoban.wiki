@@ -1,6 +1,6 @@
 ## YASS
 
-See [YASS solver](./tools/YASS/) directory for details (it is used in this game as a WASM binary).
+See [YASS solver](https://github.com/joric/sokoban/tree/main/tools/YASS) directory for details (it is used in this game as a WASM binary).
 
 YASS (Yet Another Sokoban Solver) is a GUI Sokoban with many features.
 Works with YASC (Yet Another Socoban Clone). It is truly great and solves 16x10 maps instantly.
