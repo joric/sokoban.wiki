@@ -72,7 +72,7 @@ Fortnoks uses [BSWB (Bells, Whistles and Sound Boards)](https://www.phatcode.net
 GDM module format is BSWB proprietary and cannot be converted back.
 It also includes sound samples, namely (enum value is sample number minus 1 in hex):
 
-id | file | name | hex
+ofs | file | name | id
 ---|---|---|---
 17 | Yeah.wav | end_level | 0x10
 18 | Brlrlrlm.wav | place_gem | 0x11
