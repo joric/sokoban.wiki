@@ -1,7 +1,5 @@
 ## YASS
 
-See [YASS solver](https://github.com/joric/sokoban/tree/main/tools/YASS) directory for details (it is used in this game as a WASM binary).
-
 YASS (Yet Another Sokoban Solver) is a GUI Sokoban with many features.
 Works with YASC (Yet Another Socoban Clone). It is truly great and solves 16x10 maps instantly.
 
@@ -15,6 +13,8 @@ Output notation uses just 8 characters.
 ### YASS-WASM
 
 This is [YASS](https://sourceforge.net/projects/sokobanyasc/) (Yet Another Sokoban Solver) 2.151 by Brian Damgaard, ported to WebAssembly.
+
+See [YASS solver](https://github.com/joric/sokoban/tree/main/tools/YASS) directory for details (it is used in this game as a WASM binary).
 
 * Added "-inline" option (YASS does not support stdin just yet)
 * TODO: either add stdin support or dll calls support in wasm loader
