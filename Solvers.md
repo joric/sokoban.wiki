@@ -107,10 +107,6 @@ You also need to implement args_get and args_sizes_get to pass arguments to a pr
 
 ## Other solvers
 
-The main breakththrough is using ID (Iterative Deepening) A-star instead of a simple A-star.
-
-* https://sokoban.dk/wp-content/uploads/2016/02/Timo-Virkkala-Solving-Sokoban-Masters-Thesis.pdf
-
 ### Festival
 
 Festival is a Sokoban solver written by Yaron Shoham. It is based on the novel FESS search algorithm (presented in CoG 2020).
@@ -121,3 +117,9 @@ Festival is the first program that solves all 90 levels of the XSokoban benchmar
 Also this page has a bunch of solvers, including Prolog Solver Generator (that's really slow):
 
 * https://www.joriswit.nl/sokoban/en/solvers.htm
+
+## Papers
+
+The main breakththrough is using ID (Iterative Deepening) A-star instead of a simple A-star.
+
+* https://sokoban.dk/wp-content/uploads/2016/02/Timo-Virkkala-Solving-Sokoban-Masters-Thesis.pdf
