@@ -1,7 +1,7 @@
 Welcome to the sokoban wiki!
 
 * This game uses portions of Dizzy Warehouse (1996), Lens (1998) and Fortnoks (1999).
-* Read [[Solvers]] article to learn about the automatic solver.
+* Read [[Solvers]] article about the automatic solver.
 
 ## Trivia
 
