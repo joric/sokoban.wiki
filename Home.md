@@ -19,7 +19,7 @@ Welcome to the sokoban wiki!
 * Walls, gems, game panel, 16x16 font use original graphics.
 * Dizzy animation is original but inspired by "Fast Food" (Codemasters, 1989).
 * Most of the logo graphics is from "Dizzy III - Fantazy World" (Codemasters, 1989).
-* Bang animation is from "West Bank" (Gremlin Graphics, 1985).
+* The "bang" animation is from "West Bank" (Gremlin Graphics, 1985).
 
 ### Lens
 
