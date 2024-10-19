@@ -12,14 +12,14 @@ Output notation uses just 8 characters.
 * the characters "lurd" (lowercase) indicate the movement of the player to the left, up, right, down.
 * the symbols "LURD" (in uppercase) indicate that the player pushes the box left, up, right, down.
 
-## YASS-WASM
+### WASM Version
 
 This is [YASS](https://sourceforge.net/projects/sokobanyasc/) (Yet Another Sokoban Solver) 2.151 by Brian Damgaard, ported to WebAssembly.
 
 * Added "-inline" option (YASS does not support stdin just yet)
 * TODO: either add stdin support or dll calls support in wasm loader
 
-### Usage
+#### Usage
 
 `YASS.exe -inline <space-separated level data>`
 
@@ -62,7 +62,7 @@ rtl.run();
 </script>
 ```
 
-### Build
+#### Build
 
 There are no WASM binary releases, you need LLVM 12.0.1 and FPC 3.2.2 to build cross-compiler from source.
 
@@ -98,7 +98,7 @@ I've used [fpc_wasm example](https://github.com/mikewarot/fpc_wasm) and replaced
 
 You also need to implement args_get and args_sizes_get to pass arguments to a program (see WASM_loader.js).
 
-### References
+#### References
 
 * https://wiki.freepascal.org/WebAssembly
 * https://github.com/mikewarot/fpc_wasm used as the main source
