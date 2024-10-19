@@ -12,7 +12,7 @@ Output notation uses just 8 characters.
 * the characters "lurd" (lowercase) indicate the movement of the player to the left, up, right, down.
 * the symbols "LURD" (in uppercase) indicate that the player pushes the box left, up, right, down.
 
-### WASM Version
+### YASS-WASM
 
 This is [YASS](https://sourceforge.net/projects/sokobanyasc/) (Yet Another Sokoban Solver) 2.151 by Brian Damgaard, ported to WebAssembly.
 
