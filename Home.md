@@ -95,3 +95,7 @@ All 20 16x10 maps in these games are original (probably mostly because of the sc
 
 * You can compare them to the original "pusher" maps on GitHub: https://github.com/begoon/sokoban-maps
 
+## Solvers
+
+Moved to [[Solvers]].
+
