@@ -1,6 +1,6 @@
 Welcome to the sokoban wiki!
 
-Uses portions of Dizzy Warehouse (1996), Lens (1998) and Fortnoks (1999).
+This game uses portions of Dizzy Warehouse (1996), Lens (1998) and Fortnoks (1999).
 
 ## Trivia
 
