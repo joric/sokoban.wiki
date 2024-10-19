@@ -69,8 +69,7 @@ Youtube: https://youtu.be/zQZCZ0GGZds (they are not used here).
 #### Sound Effects
 
 Fortnoks uses [BSWB (Bells, Whistles and Sound Boards)](https://www.phatcode.net/downloads.php?id=170) library for sounds.
-GDM module format is BSWB proprietary and cannot be converted back.
-It also includes sound samples, namely (enum value is sample id minus 1 in hex):
+It includes sound samples, namely (enum value is sample id minus 1 in hex):
 
 id | file | name | hex
 ---|---|---|---
