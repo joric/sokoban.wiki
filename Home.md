@@ -1,6 +1,7 @@
 Welcome to the sokoban wiki!
 
-This game uses portions of Dizzy Warehouse (1996), Lens (1998) and Fortnoks (1999).
+* This game uses portions of Dizzy Warehouse (1996), Lens (1998) and Fortnoks (1999).
+* Read [[Solvers]] article to learn about the automatic solver.
 
 ## Trivia
 
@@ -96,6 +97,3 @@ All 20 16x10 maps in these games are original (probably mostly because of the sc
 
 * There are original "pusher" maps on GitHub: https://github.com/begoon/sokoban-maps
 
-## Solvers
-
-Moved to [[Solvers]] article.
