@@ -120,6 +120,6 @@ Also this page has a bunch of solvers, including Prolog Solver Generator (that's
 
 ## Papers
 
-The main breakththrough is using ID (Iterative Deepening) A-star instead of a simple A-star.
+The main breakththrough is using IDA* (Iterative Deepening A*) instead of a simple A*.
 
 * https://sokoban.dk/wp-content/uploads/2016/02/Timo-Virkkala-Solving-Sokoban-Masters-Thesis.pdf
