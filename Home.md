@@ -80,11 +80,10 @@ Youtube: https://youtu.be/zQZCZ0GGZds (they are not used here).
 
 Fortnoks uses [BSWB](https://www.phatcode.net/downloads.php?id=170) (Bells, Whistles and Sound Boards) library for sounds.
 
-Samples use the original GDM (General Digital Music) format which is similar to S3M modules.
+Samples use the original [GDM](https://www.digitalmzx.com/wiki/GDM) (General Digital Music) format which is similar to S3M modules.
 The easiest way to extract samples from it is to use existing converters/players, e.g. MegaZeux.
 MegaZeux has gdm2s3m converter:
-
-* https://www.digitalmzx.com/wiki/GDM
+ 
 * https://github.com/AliceLR/megazeux/tree/master/contrib/gdm2s3m
 
 After converting FORTNOKS.GDM to .s3m you can open it in OpenMPT and save samples as .wav:
