@@ -3,6 +3,15 @@ Welcome to the sokoban wiki!
 * This game uses portions of Dizzy Warehouse (1996), Lens (1998) and Fortnoks (1999).
 * Read [[Solvers]] article about the automatic solver.
 
+## Keyboard Shortcuts
+
+* <kbd>Z</kbd> / <kbd>X</kbd> to undo/redo.
+* <kbd>Shift</kbd> + <kbd>Z</kbd> / <kbd>X</kbd> and to browse levels.
+* <kbd>W</kbd>, <kbd>A</kbd>, <kbd>S</kbd>, <kbd>D</kbd> or cursor arrows to move.
+* <kbd>1</kbd>, <kbd>2</kbd>, <kbd>3</kbd> to switch tileset.
+* <kbd>R</kbd> to reset level.
+* <kbd>E</kbd> to solve.
+
 ## Trivia
 
 * The original Dizzy Warehouse and Lens games have unsolvable level 16.
