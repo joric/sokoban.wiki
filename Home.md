@@ -1,6 +1,6 @@
 Welcome to the sokoban wiki!
 
-* This game uses resources from Dizzy Warehouse (1996), Lens (1998) and Fortnoks (1999).
+* This game uses portions of Dizzy Warehouse (1996), Lens (1998) and Fortnoks (1999).
 * This game uses YASS solver. Read [[Solvers]] article about the automatic solvers.
 
 ## Keyboard Shortcuts
