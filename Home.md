@@ -2,7 +2,7 @@ Welcome to the sokoban wiki!
 
 * Live demo: https://joric.github.io/sokoban/
 * This game uses portions of Dizzy Warehouse (1996), Lens (1998) and Fortnoks (1999).
-* This game uses YASS solver. Read [[Solvers]] article about the automatic solvers.
+* This game uses YASS solver. Read [[Solvers]] article about automatic solvers.
 
 ## Keyboard Shortcuts
 
