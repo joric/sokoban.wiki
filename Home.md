@@ -67,14 +67,9 @@ Software and the Gearbox logo are registered trademarks of Gearbox Software,
 LLC in the U.S. and/or other countries and used here under license.
 ```
 
-Check out some good remixes:
+Remixes: [Brandon Blume](https://www.doomworld.com/forum/topic/89375-legacy-of-grabbag-duke-nukem-theme-metal-medley/), [Darkman](https://darkman007.bandcamp.com/track/duke-nukem-3d-grabbag-metal-cover).
 
-* https://www.doomworld.com/forum/topic/89375-legacy-of-grabbag-duke-nukem-theme-metal-medley/
-* https://darkman007.bandcamp.com/track/duke-nukem-3d-grabbag-metal-cover
-
-I am not sure why it used Xixit sprites but not the music. It is available in s3m, rippable with ripper4.
-
-Youtube: https://youtu.be/zQZCZ0GGZds (they are not used here).
+Xixit music is unused, but it's rippable as s3m with ripper4: https://youtu.be/zQZCZ0GGZds
 
 #### Sound Effects
 
