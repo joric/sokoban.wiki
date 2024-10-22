@@ -93,7 +93,7 @@ id | file | name | ofs
 22 | Gbelev02.wav | move_in_menu, activate_menu | 0x15
 23 | Item15.wav | deactivate_menu | 0x16
 
-![image](https://github.com/user-attachments/assets/8eda8612-ff10-48a1-842a-d78765ff07ba)
+![image](https://github.com/user-attachments/assets/d9461ba6-14b9-4894-b902-d33fcb4e109b)
 
 ## Maps
 
