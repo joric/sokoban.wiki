@@ -68,7 +68,6 @@ LLC in the U.S. and/or other countries and used here under license.
 ```
 
 Remixes: [Brandon Blume](https://www.doomworld.com/forum/topic/89375-legacy-of-grabbag-duke-nukem-theme-metal-medley/), [Darkman](https://darkman007.bandcamp.com/track/duke-nukem-3d-grabbag-metal-cover).
-
 Xixit music is unused, but it's rippable as s3m with ripper4: https://youtu.be/zQZCZ0GGZds
 
 #### Sound Effects
