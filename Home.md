@@ -12,7 +12,7 @@ Welcome to the sokoban wiki!
 * <kbd>1</kbd>, <kbd>2</kbd>, <kbd>3</kbd> to switch tileset.
 * <kbd>R</kbd> to reset level.
 * <kbd>E</kbd> to solve.
-* <kbd>F</kbd> (or double tap) to toggle fullscreen.
+* <kbd>F</kbd> (or double tap) to go fullscreen.
 
 ## Trivia
 
