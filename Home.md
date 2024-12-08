@@ -112,10 +112,10 @@ Using YASS solver (the best one) on Ryzen 7 5800H, timer resolution is ~16 ms
                                Level  Pushes    Generated    Generated      Time
   No  W  H                      Name            Positions       Pushes        Ms
 --------------------------------------------------------------------------------
-   1 16 10                   level 1      59           84           92        16 
-   2 16 10                   level 2      77          639          780         1 
+   1 16 10                   level 1      59           84           92         0 
+   2 16 10                   level 2      77          639          780        16
    3 16 10                   level 3      95         1293         1655        16  
-   4 16 10                   level 4     121          680          799         1 
+   4 16 10                   level 4     121          680          799         0 
    5 16 10                   level 5      16           50           51        31  
    6 16 10                   level 6     105          389          452        31  
    7 16 10                   level 7      85         1799         2436       578
@@ -123,8 +123,8 @@ Using YASS solver (the best one) on Ryzen 7 5800H, timer resolution is ~16 ms
    9 16 10                   level 9     190         6382         7899        15   
   10 16 10                  level 10      75          102          112        16  
   11 16 10                  level 11      55        23710        41982        78  
-  12 16 10                  level 12     170         4210         5219         1 
-  13 16 10                  level 13      99         1020         1217         1 
+  12 16 10                  level 12     170         4210         5219         0 
+  13 16 10                  level 13      99         1020         1217         0 
   14 16 10                  level 14     162         1860         1989        62  
   15 16 10                  level 15     103        32297        70002        63  
   16 16 10                  level 16     104         6724        15417        32  
