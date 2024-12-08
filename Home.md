@@ -110,7 +110,7 @@ Using YASS solver (the best one) on Ryzen 7 5800H, timer resolution is ~16 ms
 ```
 --------------------------------------------------------------------------------
                                Level  Pushes    Generated    Generated      Time
-  No  W  H                      Name            Positions       Pushes        Ms
+  No  W  H                      Name            Positions       Pushes        ms
 --------------------------------------------------------------------------------
    1 16 10                   level 1      59           84           92        16 
    2 16 10                   level 2      77          639          780        16
