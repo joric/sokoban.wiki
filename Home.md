@@ -103,6 +103,42 @@ All 20 16x10 maps in these games are original (probably mostly because of the sc
 
 * You can compare them to the original "pusher" maps on GitHub: https://github.com/begoon/sokoban-maps
 
+## Benchmark
+
+Using YASS solver (the best one).
+
+```
+--------------------------------------------------------------------------------
+                               Level  Pushes    Generated    Generated      Time
+  No  W  H                      Name            Positions       Pushes   Seconds
+--------------------------------------------------------------------------------
+   1 16 10                   level 1      59           84           92          
+   2 16 10                   level 2      77          639          780          
+   3 16 10                   level 3      95         1293         1655          
+   4 16 10                   level 4     121          680          799          
+   5 16 10                   level 5      16           50           51          
+   6 16 10                   level 6     105          389          452          
+   7 16 10                   level 7      85         1799         2436         1
+   8 16 10                   level 8      84       668323      1153231         4
+   9 16 10                   level 9     190         6382         7899          
+  10 16 10                  level 10      75          102          112          
+  11 16 10                  level 11      55        23710        41982          
+  12 16 10                  level 12     170         4210         5219          
+  13 16 10                  level 13      99         1020         1217          
+  14 16 10                  level 14     162         1860         1989          
+  15 16 10                  level 15     103        32297        70002          
+  16 16 10                  level 16     104         6724        15417          
+  17 16 10                  level 17     125         4347         5124          
+  18 16 10                  level 18     133        27647        37066          
+  19 16 10                  level 19      98          464          561          
+  20 16 10                  level 20     165         4887         5657          
+--------------------------------------------------------------------------------
+  20    20 solved, 0 failed    Total    2121       786907      1351741         5
+--------------------------------------------------------------------------------
+Time is rounded to nearest second. A blank time denotes less than 0.5 seconds.
+
+```
+
 ## Solvers
 
 Moved to [[Solvers]].
