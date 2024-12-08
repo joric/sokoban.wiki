@@ -105,7 +105,7 @@ All 20 16x10 maps in these games are original (probably mostly because of the sc
 
 ## Benchmark
 
-Using YASS solver (the best one) on Ryzen 5 7800H, timer resolution is ~16 ms
+Using YASS solver (the best one) on Ryzen 7 5800H, timer resolution is ~16 ms
 
 ```
 --------------------------------------------------------------------------------
