@@ -5,10 +5,8 @@ Works with YASC (Yet Another Socoban Clone). It is truly great and solves 16x10 
 
 * https://sourceforge.net/projects/sokobanyasc
 
-Output notation uses just 8 characters.
-
-* the characters "lurd" (lowercase) indicate the movement of the player to the left, up, right, down.
-* the symbols "LURD" (in uppercase) indicate that the player pushes the box left, up, right, down.
+Output notation uses 8 characters. The symbols "lurd" (lowercase) indicate the movement of the player to the left, up, right, down.
+The symbols "LURD" (in uppercase) indicate that the player pushes the box left, up, right, down.
 
 ### YASS-WASM
 
