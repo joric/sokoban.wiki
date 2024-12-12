@@ -10,7 +10,7 @@ The symbols "LURD" (in uppercase) indicate that the player pushes the box left, 
 
 ### YASS-WASM
 
-This is [YASS](https://sourceforge.net/projects/sokobanyasc/) (Yet Another Sokoban Solver) 2.151 by Brian Damgaard, ported to WebAssembly.
+This is [YASS](https://sourceforge.net/projects/sokobanyasc/) (Yet Another Sokoban Solver) 2.151 by Brian Damgaard, ported to WebAssembly (by me).
 
 See [YASS solver](https://github.com/joric/sokoban/tree/main/tools/YASS) directory for details (it is used in this game as a WASM binary).
 
