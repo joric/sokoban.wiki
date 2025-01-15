@@ -103,6 +103,14 @@ All 20 16x10 maps in these games are original (probably mostly because of the sc
 
 * You can compare them to the original "pusher" maps on GitHub: https://github.com/begoon/sokoban-maps
 
+## PWA
+
+Web version supports PWA (progressive web application), you can install it to work offline.
+
+## Solvers
+
+Moved to [[Solvers]].
+
 ## Benchmark
 
 Using YASS solver (the best one) on Ryzen 7 5800H, timer resolution is ~16 ms
@@ -136,8 +144,3 @@ Using YASS solver (the best one) on Ryzen 7 5800H, timer resolution is ~16 ms
   20    20 solved, 0 failed    Total    2121       786907      1351741     5000+
 --------------------------------------------------------------------------------
 ```
-
-## Solvers
-
-Moved to [[Solvers]].
-
