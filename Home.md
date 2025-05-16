@@ -37,7 +37,7 @@ Welcome to the sokoban wiki!
 PC graphics was packed using `splink.exe` that links Autodesk Animator sprites (.cel) together.
 It doesn't have sources, but the format is simple.
 It's just width, height, data size (2 bytes each, so 6 bytes) and bitmap data, one byte per pixel.
-Palette data is stored independently.
+Palette data (256 * 3 = 768 bytes) is stored independently in the another file.
 
 Lens uses various sources, sometimes with an altered (rotated) palette.
 
