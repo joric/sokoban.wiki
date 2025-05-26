@@ -107,6 +107,25 @@ All 20 16x10 maps in these games are original (mostly because of the screen size
 
 Web version supports PWA (progressive web application), you can install it to work offline.
 
+There are a few files that add PWA support: manifest.json, workbox-config.js and sw.js. The latter two are generated automatically.
+
+Run this in project root:
+
+```sh
+npm install workbox-cli --global
+workbox wizard # use . as root directory
+workbox generateSW
+git add workbox-config.js sw.js
+```
+
+Then you also have to include this into your js init code:
+
+```js
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js');
+  }
+```
+
 ## Solvers
 
 Moved to [[Solvers]].
