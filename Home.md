@@ -107,7 +107,7 @@ All 20 16x10 maps in these games are original (mostly because of the screen size
 
 Web version supports PWA (progressive web application), you can install it to work offline.
 
-Assuming you wrote your won `manifest.json`, you can use `mapbox-cli` to autogenerate a few files that add offline PWA support, namely `sw.js` and `workbox-*.js` (map files are debugging only, you don't need them).
+Assuming you already composed your own `manifest.json`, you can use `mapbox-cli` to autogenerate a few files that add offline PWA support, namely `sw.js` and `workbox-*.js` (map files are debugging only, you don't need them).
 
 Run this in project root:
 
