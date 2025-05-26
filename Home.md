@@ -118,7 +118,7 @@ workbox generateSW
 git add sw.js workbox-*.js
 ```
 
-Then you also have to include this into your js init code:
+Then you also have to put this into beginning of your js init code:
 
 ```js
   if ('serviceWorker' in navigator) {
