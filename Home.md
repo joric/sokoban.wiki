@@ -113,7 +113,7 @@ Run this in project root:
 
 ```sh
 npm install workbox-cli --global
-workbox wizard # use . as root directory
+workbox wizard # then type . as root directory
 workbox generateSW
 git add sw.js workbox-87e60431.js
 ```
