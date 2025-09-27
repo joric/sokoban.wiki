@@ -97,6 +97,8 @@ id | file | name | ofs
 22 | Gbelev02.wav | move_in_menu, activate_menu | 0x15
 23 | Item15.wav | deactivate_menu | 0x16
 
+The music is not implemented in web just yet (kind of too noisy).
+
 ## Maps
 
 All 20 16x10 maps in these games are original (mostly because of the screen size limitation at the time).
