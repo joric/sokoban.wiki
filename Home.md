@@ -97,7 +97,7 @@ id | file | name | ofs
 22 | Gbelev02.wav | move_in_menu, activate_menu | 0x15
 23 | Item15.wav | deactivate_menu | 0x16
 
-The music is not implemented in web just yet (kind of too noisy).
+The sound is not implemented in web just yet (mostly commented out, because it's kind of too noisy), but it's very easy and all resources are there.
 
 ## Maps
 
