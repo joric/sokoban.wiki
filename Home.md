@@ -43,7 +43,7 @@ Lens uses various sources, sometimes with an altered (rotated) palette.
 
 * Walls - orignal hand-painted grey as a stone wall (there are several sprites), then color-remapped.
 * Gems - from "Hexxagon" (PC, DOS, 1993, Argo Games, published by "Software Revolution!") 
-* Ghost - from "Magicland Dizzy" (PC, DOS, 1991, The Haunted Swamp, https://yolkfolk.com/games/magicland-dizzy/)
+* Ghost - from "Magicland Dizzy" (PC, DOS, 1991, The Haunted Swamp screen, https://yolkfolk.com/games/magicland-dizzy/)
 * Font - from "Magicland Dizzy" (see font here https://youtu.be/aJp4OrPsJmI?t=1472)
 
 ### Fortnoks
