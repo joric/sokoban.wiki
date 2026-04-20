@@ -41,7 +41,7 @@ Palette data (256 * 3 = 768 bytes) is stored independently in the another file.
 
 Lens uses various sources, sometimes with an altered (rotated) palette.
 
-* Walls - from "WordLife" (PC, DOS, 1993), color-remapped (marble texture from 3D studio, TUTMARB.JPG).
+* Walls - from "WordLife" (PC, DOS, 1993), color-remapped (marble texture from 3DS, TUTMARB.JPG + MARBPALE.BMP).
 * Gems - from "Hexxagon" (PC, DOS, 1993, Argo Games, published by "Software Revolution!") 
 * Ghost - from "Magicland Dizzy" (PC, DOS, 1991, The Haunted Swamp map, https://yolkfolk.com/games/magicland-dizzy/)
 * Font - from "Magicland Dizzy" (see font here https://youtu.be/aJp4OrPsJmI?t=1472)
