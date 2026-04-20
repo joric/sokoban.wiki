@@ -41,14 +41,14 @@ Palette data (256 * 3 = 768 bytes) is stored independently in the another file.
 
 Lens uses various sources, sometimes with an altered (rotated) palette.
 
-* Walls - from "WordLife" (PC, DOS, 1993, Vladimir Krylov) - there are several sprites, color-remapped.
+* Walls - from "WordLife" (PC, DOS, 1993, Vladimir Krylov), color-remapped (marble texture from 3D studio).
 * Gems - from "Hexxagon" (PC, DOS, 1993, Argo Games, published by "Software Revolution!") 
 * Ghost - from "Magicland Dizzy" (PC, DOS, 1991, The Haunted Swamp map, https://yolkfolk.com/games/magicland-dizzy/)
 * Font - from "Magicland Dizzy" (see font here https://youtu.be/aJp4OrPsJmI?t=1472)
 
 ### Fortnoks
 
-* Walls - from WordLife (1993), color-remapped.
+* Walls - from WordLife (marble texture), color-remapped.
 * Font and logo - original, rendered in 3D Studio, DOS version (1990).
 * Gems - gem sprites from Xixit (1995) by Optik Software, Inc.
 
