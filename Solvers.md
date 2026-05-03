@@ -1,7 +1,7 @@
 ## YASS
 
 YASS (Yet Another Sokoban Solver) is a GUI Sokoban with many features.
-Works with YASC (Yet Another Socoban Clone). It is truly great and solves 16x10 maps instantly.
+Works with YASC (Yet Another Socoban Clone). It is truly great and solves 16x10 maps instantly. Big space solvers go from DFS to BFS to A* to IDA* (Iterative Deepening). This solver uses the latter.
 
 * https://sourceforge.net/projects/sokobanyasc
 
