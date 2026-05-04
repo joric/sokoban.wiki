@@ -87,7 +87,7 @@ After converting FORTNOKS.GDM to .s3m you can open it in OpenMPT and save sample
 
 There is no sequence or patterns, just a few samples:
 
-id | file | name | ofs | Origin
+id | file | name | ofs | source
 ---|---|---|---|---
 17 | Yeah.wav | end_level | 0x10 | Aladdin
 18 | Brlrlrlm.wav | place_gem | 0x11 | Xixit
