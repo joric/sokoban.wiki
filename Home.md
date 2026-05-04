@@ -89,9 +89,9 @@ There is no sequence or patterns, just a few samples:
 
 id | file | name | ofs | Origin
 ---|---|---|---|---
-17 | Yeah.wav | end_level | 0x10 | 
+17 | Yeah.wav | end_level | 0x10 | Aladdin
 18 | Brlrlrlm.wav | place_gem | 0x11 | Xixit
-19 | hahaha.wav | fail_level | 0x12 | 
+19 | hahaha.wav | fail_level | 0x12 | Aladdin
 20 | tumtum.wav | move_gem | 0x13 | Xixit
 21 | Builthit.wav | select_item | 0x14 | Duke Nukem
 22 | Gbelev02.wav | move_in_menu, activate_menu | 0x15 |  Duke Nukem 
