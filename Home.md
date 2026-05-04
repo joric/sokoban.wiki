@@ -87,17 +87,17 @@ After converting FORTNOKS.GDM to .s3m you can open it in OpenMPT and save sample
 
 There is no sequence or patterns, just a few samples:
 
-id | file | name | ofs
----|---|---|---
-17 | Yeah.wav | end_level | 0x10
-18 | Brlrlrlm.wav | place_gem | 0x11
-19 | hahaha.wav | fail_level | 0x12
-20 | tumtum.wav | move_gem | 0x13
-21 | Builthit.wav | select_item | 0x14
-22 | Gbelev02.wav | move_in_menu, activate_menu | 0x15
-23 | Item15.wav | deactivate_menu | 0x16
+id | file | name | ofs | Origin
+---|---|---|---|---
+17 | Yeah.wav | end_level | 0x10 | 
+18 | Brlrlrlm.wav | place_gem | 0x11 | Xixit
+19 | hahaha.wav | fail_level | 0x12 | 
+20 | tumtum.wav | move_gem | 0x13 | Xixit
+21 | Builthit.wav | select_item | 0x14 | Duke Nukem
+22 | Gbelev02.wav | move_in_menu, activate_menu | 0x15 |  Duke Nukem 
+23 | Item15.wav | deactivate_menu | 0x16 |  Duke Nukem 
 
-The sound is not implemented in web just yet (mostly commented out, because it's kind of too noisy), but it's very easy and all resources are there.
+The ingame sounds are not implemented in web just yet (mostly commented out, because it's kind of too noisy), but it's very easy and all resources are there.
 
 ## Maps
 
