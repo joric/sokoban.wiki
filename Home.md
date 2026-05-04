@@ -21,7 +21,7 @@ Welcome to the sokoban wiki!
 * There are two Fortnoks versions in the wild, with sound, and without sound.
 * All games allow level switching with the Z and X keys while holding Shift.
 * Sources are somewhat incomplete, most resource data files are pre-baked.
-* Dizzy Warehouse was popularized by the Thomas Pynchon's book "Bleeding Edge" (2003).
+* Dizzy Warehouse was popularized by the Thomas Pynchon's book "Bleeding Edge" (2013).
 
 ## Games
 
