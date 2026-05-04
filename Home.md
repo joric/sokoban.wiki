@@ -7,7 +7,7 @@ Welcome to the sokoban wiki!
 ## Keyboard Shortcuts
 
 * <kbd>Z</kbd> / <kbd>X</kbd> to undo/redo.
-* <kbd>Shift</kbd> + <kbd>Z</kbd> / <kbd>X</kbd> and to browse levels.
+* <kbd>Shift</kbd> + <kbd>Z</kbd> / <kbd>X</kbd> to switch levels.
 * <kbd>W</kbd>, <kbd>A</kbd>, <kbd>S</kbd>, <kbd>D</kbd> or cursor arrows to move.
 * <kbd>1</kbd>, <kbd>2</kbd>, <kbd>3</kbd> to switch tileset.
 * <kbd>R</kbd> to reset level.
